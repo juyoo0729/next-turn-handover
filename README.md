@@ -75,6 +75,6 @@ Python 전처리 → AI 문맥 해석 → Python 근거·형식 검증 → 애�
 
 - [HTML PoC](index.html)
 - [A4 2페이지 기획안](docs/proposal.pdf)
-- [제작 회고 초안](docs/blog-post.md)
+- [티스토리 제작 회고](https://juyoo0729.tistory.com/42) · [회고 원문](docs/blog-post.md)
 
 공모전 수상이나 실제 매장 도입 실적을 의미하지 않습니다. 기획과 프로토타입의 구현 범위를 확인할 수 있도록 공개합니다.
